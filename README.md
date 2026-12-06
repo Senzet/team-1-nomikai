@@ -1,12 +1,12 @@
-# (Tên ứng dụng)
+# Quỹ Đen & Chia Tiền Không Quạu
 
-- Nhóm: (số nhóm)
-  - Leader: (tên)
-  - FE: (tên)
-  - BE: (tên)
-- Chủ đề: (một câu)
-- Khách hàng: (khách hàng trong danh sách chủ đề)
-- Thao tác trình bày: "Bấm 〇〇 thì △△"
+- Nhóm: [số nhóm]
+  - Leader: グエン・ドゥック・アイン
+  - FE: グエン・ヴァン・トゥアン・ミン
+  - BE: マック・クアン・ズン
+- Chủ đề: Ứng dụng web chia tiền nhậu cho nhóm bạn (tạo kèo, nhập bill, chia tiền, nhắc nợ).
+- Khách hàng: Nhóm bạn đi nhậu (3–10 người), có 1 người chủ chi/đặt cọc.
+- Thao tác trình bày: "Bấm Chia tiền thì hiện bảng mỗi người phải trả bao nhiêu và mã VietQR của chủ chi."
 
 ## Cách chạy
 
