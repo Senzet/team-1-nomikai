@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quỹ Đen & Chia Tiền Không Quạu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>🍻 Quỹ Đen &amp; Chia Tiền Không Quạu</h1>
+        <p>Chia tiền nhậu êm ru, không ai quạu!</p>
+      </header>
+
+      <section class="card" id="session"></section>
+
+      <section class="card">
+        <h2>👥 Thành viên</h2>
+        <ul class="chips" id="members"></ul>
+      </section>
+
+      <section class="card">
+        <h2>🍢 Món đã gọi</h2>
+        <table>
+          <thead>
+            <tr><th>Món</th><th>SL</th><th>Đơn giá</th><th>Thành tiền</th></tr>
+          </thead>
+          <tbody id="items"></tbody>
+          <tfoot>
+            <tr><td colspan="3">Tổng cộng</td><td id="total"></td></tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <button class="split-btn" id="split-btn" type="button">💸 Chia tiền</button>
+
+      <section class="card result" id="result" aria-live="polite">
+        <h2>🧾 Kết quả</h2>
+        <p class="muted" id="result-body">Bấm "Chia tiền" để xem mỗi người phải trả bao nhiêu.</p>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
